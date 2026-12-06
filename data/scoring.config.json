@@ -1,0 +1,9 @@
+{
+  "compensation": 30,
+  "companyQuality": 15,
+  "experienceFit": 15,
+  "relationshipAccess": 15,
+  "interviewLikelihood": 10,
+  "advancement": 10,
+  "location": 5
+}

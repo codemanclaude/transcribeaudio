@@ -1,0 +1,461 @@
+[
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "website": "https://www.anthropic.com",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-lab",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "website": "https://openai.com",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-lab",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor",
+    "website": "https://cursor.com",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-developer-tools",
+        "confidence": "inferred",
+        "note": "Filing label only. Alex uses Cursor; that is not company research."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Using the product is not a briefing on the employer.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "xai",
+    "name": "xAI",
+    "website": "https://x.ai",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-lab",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "website": "https://www.perplexity.ai",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-application",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "google-deepmind",
+    "name": "Google DeepMind",
+    "website": "https://deepmind.google",
+    "employerGroup": "google",
+    "categories": [
+      {
+        "id": "ai-lab",
+        "confidence": "inferred",
+        "note": "Filing label only. Same employer group as Google Cloud, different public site."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list, together with Google Cloud AI.",
+    "focus": "Kept as its own record so research does not collapse two entry points. Hiring may sit under Google.",
+    "nextAction": "Confirm whether commercial roles sit here or under Google, and name the public careers destination with a URL.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": ["google-cloud"],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "google-cloud",
+    "name": "Google Cloud",
+    "website": "https://cloud.google.com",
+    "employerGroup": "google",
+    "categories": [
+      {
+        "id": "enterprise-ai",
+        "confidence": "inferred",
+        "note": "Filing label for the AI motion Alex named. Not a claim about open roles."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list as Google Cloud AI, paired with DeepMind.",
+    "focus": "Employer is Google. This record is the cloud and AI sales entry point, not a separate company.",
+    "nextAction": "Find the public page for cloud AI sales roles and the sales leadership names that page or a news source actually prints.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": ["google-deepmind"],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "website": "https://www.microsoft.com",
+    "employerGroup": "microsoft",
+    "categories": [
+      {
+        "id": "enterprise-ai",
+        "confidence": "inferred",
+        "note": "Alex named Microsoft AI. It is recorded as Microsoft, not as a separate employer."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list as Microsoft AI.",
+    "focus": "Not researched. Do not split out a fictional Microsoft AI employer record.",
+    "nextAction": "Identify which Microsoft sales organization covers AI products, using Microsoft's own pages, then record named people.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "databricks",
+    "name": "Databricks",
+    "website": "https://www.databricks.com",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "enterprise-ai",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "hugging-face",
+    "name": "Hugging Face",
+    "website": "https://huggingface.co",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-developer-tools",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral AI",
+    "website": "https://mistral.ai",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-lab",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "website": "https://cohere.com",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "enterprise-ai",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "website": "https://elevenlabs.io",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "voice-ai",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "glean",
+    "name": "Glean",
+    "website": "https://www.glean.com",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "enterprise-ai",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "harvey",
+    "name": "Harvey",
+    "website": "https://www.harvey.ai",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-application",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "sierra",
+    "name": "Sierra",
+    "website": "https://sierra.ai",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-application",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  },
+  {
+    "id": "replit",
+    "name": "Replit",
+    "website": "https://replit.com",
+    "employerGroup": null,
+    "categories": [
+      {
+        "id": "ai-developer-tools",
+        "confidence": "inferred",
+        "note": "Filing label only. No company brief has been written."
+      }
+    ],
+    "priority": "primary",
+    "whyTarget": "Named on Alex's 2026-12-06 list of AI companies to investigate.",
+    "focus": "Not researched. Do not describe products, funding, or openings until a source is stored.",
+    "nextAction": "From public pages, identify who leads commercial sales and who recruits for those roles. Record the person only with a source.",
+    "lastVerifiedAt": null,
+    "excluded": false,
+    "relatedCompanyIds": [],
+    "sources": [
+      {
+        "label": "Initial target list from Alex, 2026-12-06",
+        "url": null,
+        "confidence": "user_stated"
+      }
+    ]
+  }
+]

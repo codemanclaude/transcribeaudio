@@ -1,0 +1,51 @@
+[
+  {
+    "id": "act-foundation-2026-12-06",
+    "at": "2026-12-06T17:30:00.000Z",
+    "kind": "project",
+    "status": "completed",
+    "summary": "Established the CareerAgent foundation: data model, initial company watchlist, scoring rules, and command center. No companies were researched beyond the names Alex supplied. No messages were sent and no applications were submitted.",
+    "sources": [
+      "Master project prompt received 2026-12-06",
+      "GitHub account codemanclaude",
+      "SkyDial public sign-in page fetched 2026-12-06",
+      "Cursor canvas store titles reviewed; customer and private operating detail was not copied"
+    ],
+    "changed": [
+      "documentation",
+      "data model",
+      "companies.seed.json",
+      "command center"
+    ],
+    "attention": "The August CyberSecurityJobSearch checkout was not available. The résumé was not found. The GitHub repository hosting this work is public."
+  },
+  {
+    "id": "act-mac-audit-blocked-2026-12-06",
+    "at": "2026-12-06T17:35:00.000Z",
+    "kind": "blocked",
+    "status": "blocked",
+    "summary": "Could not audit ~/leadsync/CyberSecurityJobSearch. This cloud machine has no leadsync directory, and codemanclaude's GitHub account lists only transcribeaudio and userauth. The old repository was not modified because it was not opened.",
+    "sources": [
+      "Local filesystem search of this cloud machine",
+      "GitHub repository list for codemanclaude"
+    ],
+    "changed": [],
+    "attention": "On the Mac, read CURRENT_STATE.md and git status without resetting, cleaning, or committing that repository. See docs/MAC_AUDIT_CHECKLIST.md."
+  },
+  {
+    "id": "act-mac-workers-visible-2026-12-06",
+    "at": "2026-12-06T18:56:00.000Z",
+    "kind": "blocked",
+    "status": "blocked",
+    "summary": "Alex's MacBook Pro was online, including a worker for ~/leadsync/CyberSecurityJobSearch. This cloud run cannot place work on that worker. No Mac file was opened and the August repository was not modified.",
+    "sources": [
+      "Self-hosted worker list at 12:56 PM CT on December 6, 2026",
+      "Task placement attempts on this cloud run"
+    ],
+    "changed": [
+      "CURRENT_STATE.md",
+      "docs/AUDIT.md"
+    ],
+    "attention": "Start the read-only checklist from the CyberSecurityJobSearch machine in Grok Build. This chat stays on the cloud VM."
+  }
+]
