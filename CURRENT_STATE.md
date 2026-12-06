@@ -33,6 +33,6 @@ Claude is on the Mac in a local “CareerAgent project setup” session, paused 
 ## Next session
 
 1. Make the GitHub repository private, or move this project to a private repository named CareerAgent.
-2. Run the read-only Mac checklist from a worker on that checkout.
-3. Put the latest résumé in `data/private/`.
+2. Run the read-only Mac checklist only inside `~/leadsync`. Do not search the rest of the Mac.
+3. Alex puts a résumé in `data/private/` himself if he wants one there. No agent searches for it.
 4. Pick one watchlist company and record only what its public pages support.

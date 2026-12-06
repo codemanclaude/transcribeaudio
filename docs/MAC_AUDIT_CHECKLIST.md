@@ -1,6 +1,6 @@
 # Read-only checklist for the Mac
 
-Run this on the Mac that may hold `~/leadsync/CyberSecurityJobSearch`. Do not `git reset`, `git checkout --`, `git clean`, commit, or delete anything in that repository. If the directory is missing, search by name and stop after you find the real checkout.
+Run this only inside `~/leadsync`. Do not search, list, or open `$HOME`, Desktop, Documents, Downloads, or any other folder. Do not run `mdfind`, Spotlight, or a home-directory search for a résumé or for a person's name. If `~/leadsync/CyberSecurityJobSearch` is missing, stop and ask. Do not `git reset`, `git checkout --`, `git clean`, commit, or delete anything in that repository.
 
 ```bash
 ls -la "$HOME/leadsync/CyberSecurityJobSearch"
@@ -17,18 +17,9 @@ Read, do not edit:
 - `scan.config.json`
 - the top of `data/pipeline.json` and `data/pipeline.seed.json`
 
-While reading pipeline data, mark each opportunity as research or fixture. Copy a company into CareerAgent only when the note is real research, and keep the original wording’s source. Do not copy demo rows.
+While reading pipeline data, mark each opportunity as research or fixture. Copy a company into CareerAgent only when the note is real research, and keep the original wording’s source. Do not copy demo rows. Do not look for, open, or copy a résumé. If one is needed, Alex puts it in `data/private/` himself.
 
-Résumé search, still without moving files until one is clearly the latest:
-
-```bash
-mdfind -name 'resume' 2>/dev/null | head
-mdfind 'Alex' 2>/dev/null | head
-```
-
-Prefer a PDF or document whose date is the latest. Place a copy in CareerAgent `data/private/`. Do not commit it.
-
-Also note whether these exist, and do not launch the dialer or the debug browser as part of the audit:
+Also note whether these exist inside `~/leadsync` or `/Applications` only, and do not launch the dialer or the debug browser as part of the audit:
 
 - `/Applications/CyberSecurityJobSearch.app`
 - a process listening on port 9247

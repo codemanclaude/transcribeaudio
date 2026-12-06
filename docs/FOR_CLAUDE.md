@@ -1,6 +1,12 @@
 # Guidance for Claude on the Mac
 
-Written December 6, 2026, 1:05 PM CT, from the CareerAgent cloud session. This session cannot type into the Claude window. Paste this file into that chat.
+Written December 6, 2026, 1:13 PM CT. Paste this into the Claude chat.
+
+## Stop
+
+The only folder shared is `~/leadsync`. Do not search, list, or open anything outside it. That includes Desktop, Documents, Downloads, and the rest of the home folder. Do not run `mdfind` or any other whole-Mac search. The résumé search in the earlier checklist is withdrawn.
+
+You already opened two files in Downloads. Do not open them again. Do not copy them. Do not delete anything in Downloads, on the Desktop, or in Documents. Those files stay where they are. If you copied their contents into a CareerAgent file, delete that CareerAgent file and do not read it again. Then stop touching the filesystem until Alex says to continue.
 
 ## What is already true
 
@@ -10,11 +16,11 @@ That GitHub repository is public. Do not commit the résumé, the confidential l
 
 The August checkout you have open is read-only. The bash prompt on screen only prints `DECISIONS.md`, the August codebase audit, and library line counts. Allow that once. Do not reset, clean, commit, or edit that repository. Separate real research from demo fixtures before copying any company forward.
 
-You already did the right thing with the résumé and the legal document: stop, and do not reuse the text. Keep résumé facts in a gitignored local file.
+Do not reuse text from the résumé or from any file outside `~/leadsync`. Do not quote those file names in a commit, a document, or a chat summary.
 
 ## What to do next
 
-Use computer use to open Google Antigravity and direct it to build CareerAgent out from this foundation. Antigravity writes the code. You steer it. You do not rebuild the app inside the August repository.
+Wait until Alex says to continue. When he does, stay inside `~/leadsync` and the existing CareerAgent checkout. Use computer use to open Google Antigravity and direct it to build CareerAgent out from this foundation. Antigravity writes the code. You steer it. You do not rebuild the app inside the August repository. You do not go looking for a résumé.
 
 Tell Antigravity:
 

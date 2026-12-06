@@ -9,6 +9,10 @@
 
 Times in the activity seed are 11:30 AM and 11:35 AM CT on December 6, 2026.
 
+## 0.1.3 — December 6, 2026, 1:13 PM CT
+
+- Withdrew the whole-Mac résumé search. `docs/MAC_AUDIT_CHECKLIST.md` no longer runs `mdfind` or reads Desktop, Documents, or Downloads. `docs/FOR_CLAUDE.md` tells Claude to stay inside `~/leadsync` and not to copy the Downloads files it already opened.
+
 ## 0.1.2 — December 6, 2026, 1:05 PM CT
 
 - Added `docs/FOR_CLAUDE.md`: allow the read-only August audit, keep the résumé and the legal document out of git, and have Claude direct Antigravity at the existing CareerAgent branch.
