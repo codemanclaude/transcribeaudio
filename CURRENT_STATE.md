@@ -1,6 +1,6 @@
 # Current state
 
-Updated December 6, 2026, America/Chicago.
+Updated December 6, 2026, 12:56 PM CT.
 
 ## Running
 
@@ -18,15 +18,21 @@ Notes saved in the UI go to `data/runtime/state.json`, which is gitignored. A r�
 | Hiring signals | Vocabulary only. Zero events. |
 | Outreach | Empty queue. No send control. |
 | Applications | Not built |
-| Activity | Foundation completed. Mac audit blocked. |
+| Activity | Foundation completed. Mac workers are visible. This cloud run still cannot read them. |
 
 ## Not done, on purpose
 
 Company briefs, decision-maker maps, LinkedIn edits, résumé tailoring, browser automation, and scheduled research. Those wait on the Mac audit, the résumé, and a private repository.
 
+## Mac, as of 12:56 PM CT
+
+Alex's MacBook Pro is connected. Workers are registered for `~/leadsync/CyberSecurityJobSearch`, `~/leadsync/SkyDial`, and several Sellfire and HubSpot folders. This CareerAgent run is still the cloud VM for `codemanclaude/transcribeaudio`. A task started here cannot be moved onto those workers. The files were not opened, and the August repository was not modified.
+
+To audit it, start a run whose machine is `~/leadsync/CyberSecurityJobSearch` and follow `docs/MAC_AUDIT_CHECKLIST.md`.
+
 ## Next session
 
 1. Make the GitHub repository private, or move this project to a private repository named CareerAgent.
-2. On the Mac, follow `docs/MAC_AUDIT_CHECKLIST.md` without changing the old repository.
+2. Run the read-only Mac checklist from a worker on that checkout.
 3. Put the latest résumé in `data/private/`.
 4. Pick one watchlist company and record only what its public pages support.

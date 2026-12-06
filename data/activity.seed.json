@@ -31,5 +31,21 @@
     ],
     "changed": [],
     "attention": "On the Mac, read CURRENT_STATE.md and git status without resetting, cleaning, or committing that repository. See docs/MAC_AUDIT_CHECKLIST.md."
+  },
+  {
+    "id": "act-mac-workers-visible-2026-12-06",
+    "at": "2026-12-06T18:56:00.000Z",
+    "kind": "blocked",
+    "status": "blocked",
+    "summary": "Alex's MacBook Pro was online, including a worker for ~/leadsync/CyberSecurityJobSearch. This cloud run cannot place work on that worker. No Mac file was opened and the August repository was not modified.",
+    "sources": [
+      "Self-hosted worker list at 12:56 PM CT on December 6, 2026",
+      "Task placement attempts on this cloud run"
+    ],
+    "changed": [
+      "CURRENT_STATE.md",
+      "docs/AUDIT.md"
+    ],
+    "attention": "Start the read-only checklist from the CyberSecurityJobSearch machine in Grok Build. This chat stays on the cloud VM."
   }
 ]

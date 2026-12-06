@@ -16,6 +16,10 @@ Checked:
 
 The old repository was not opened, reset, cleaned, or committed to, because it was not here.
 
+### Mac workers seen at 12:56 PM CT
+
+A later check found Alex's MacBook Pro online, with idle workers whose directories include `~/leadsync/CyberSecurityJobSearch` and `~/leadsync/SkyDial`. This run still executes on the cloud VM. The task interface only places a subagent on this same VM or on a new cloud VM, so the workers could be listed and not used. No file on the Mac was read.
+
 Files named in the brief and not readable here: `CURRENT_STATE.md`, `PROJECT_TRUTH.md`, `data/pipeline.json`, `data/pipeline.seed.json`, `scan.config.json`, `chatgpt_project_package/`, `.playwright/chrome-profile`, and `02_Cursor_Cybersecurity_Job_Search_Project_Guide.md`.
 
 The Chrome app, port 9247, and `http://127.0.0.1:43147` belong to that Mac setup. They are not running here, and this project does not bind them.

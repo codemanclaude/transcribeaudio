@@ -8,3 +8,8 @@
 - Left outreach send, applications, Playwright, and computer use unbuilt.
 
 Times in the activity seed are 11:30 AM and 11:35 AM CT on December 6, 2026.
+
+## 0.1.1 — December 6, 2026, 12:56 PM CT
+
+- Confirmed Alex's MacBook Pro is connected and that `~/leadsync/CyberSecurityJobSearch` has a worker.
+- Recorded that this cloud run cannot send work to that worker. The August checkout is still unread and unmodified.
