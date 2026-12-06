@@ -1,0 +1,53 @@
+{
+  "preferredName": "Alex",
+  "nameSource": "The name Alex is how the SkyDial operator materials refer to the owner. No last name was available in sources this run could read. The GitHub display name on this account is a separate handle and is not treated as a legal name.",
+  "currentEmployer": null,
+  "currentEmployerNote": "Not on file. Do not guess. Do not contact the employer or coworkers about this search, and do not put the employer name in this repository while it is public.",
+  "locationPreference": {
+    "statement": "Remote in the United States, or the Austin area.",
+    "confidence": "user_stated",
+    "source": "Career brief, 2026-12-06. Home address was not collected."
+  },
+  "compensation": {
+    "objective": "Maximize earning potential. Job title is secondary to realistic pay, including a title that sounds less senior.",
+    "totalCompTarget": "$200,000–$300,000 or more",
+    "base": "Strong base salary is a preference.",
+    "equity": "Meaningful equity is a preference where it fits the company.",
+    "confidence": "user_stated",
+    "constraint": "These are priorities, not filters. Advertised OTE is not verified compensation. Leave a score blank when realistic pay is unknown."
+  },
+  "userStatedBackground": [
+    "Senior account executive experience.",
+    "B2B software and digital marketing sales.",
+    "Outbound prospecting, cold calling, consultative selling, demonstrations, negotiation, and closing.",
+    "Experience selling to business owners and improving a sales process.",
+    "Entrepreneurial experience.",
+    "Practical software development and AI implementation, including browser automation, API integrations, and agent workflows.",
+    "Projects named by Alex: SkyDial, CRM and dialer integrations, automated lead research, and AI-supported business intelligence."
+  ],
+  "demonstrated": [
+    {
+      "claim": "SkyDial at https://skydial.tech is an invitation-only web application Alex operates.",
+      "confidence": "verified",
+      "source": "Public page fetched on 2026-12-06 returned a Google sign-in wall and said access is by invitation.",
+      "withheld": "Internal workflows, customer records, and dialer procedures were not copied into this project."
+    },
+    {
+      "claim": "A completed public-website audit covered 496 U.S. home-service contractor leads on 2026-11-28.",
+      "confidence": "verified",
+      "source": "Aggregate counts in a private working canvas: 7 explicit marketing vendors, 4 possible vendors, 70 design-only credits, 265 with no public vendor evidence, 150 sites not verified.",
+      "withheld": "Business names, phones, and websites from that audit are not stored here."
+    }
+  ],
+  "notOnFile": [
+    "Résumé file and the date it was last edited",
+    "Employer names, titles as printed, and employment dates",
+    "Quota, revenue, attainment, or any other performance number",
+    "Education, certifications, and languages",
+    "LinkedIn URL and the current headline, About, and featured section",
+    "Photograph, banner, and recommendations",
+    "Cities lived in, beyond the stated Austin-area preference",
+    "Compensation history"
+  ],
+  "publishingRule": "Nothing in demonstrated may be pasted into LinkedIn, a résumé, or an application until Alex approves the exact sentence. User-stated background is his own description and still needs the résumé before it is rewritten as experience bullets."
+}

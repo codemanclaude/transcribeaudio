@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ai-labs",
+    "name": "Frontier AI labs",
+    "status": "seeded",
+    "note": "Anthropic, OpenAI, xAI, Google DeepMind, and Mistral are on the initial watchlist. None has a researched brief yet."
+  },
+  {
+    "id": "ai-developer-tools",
+    "name": "AI developer tools",
+    "status": "seeded",
+    "note": "Cursor, Hugging Face, and Replit are on the initial watchlist as filing labels only."
+  },
+  {
+    "id": "ai-agents",
+    "name": "AI agents and automation",
+    "status": "open-research",
+    "note": "No additional companies have been added. Do not backfill this lane with guessed logos."
+  },
+  {
+    "id": "enterprise-ai",
+    "name": "Enterprise AI platforms",
+    "status": "seeded",
+    "note": "Google Cloud, Microsoft, Databricks, Cohere, and Glean are filing labels on the initial list."
+  },
+  {
+    "id": "cybersecurity",
+    "name": "Cybersecurity",
+    "status": "held",
+    "note": "The August 2026 36-company watchlist was not migrated. It stays in the original project until a read-only Mac audit can separate research from demo fixtures."
+  },
+  {
+    "id": "cloud",
+    "name": "Cloud infrastructure",
+    "status": "open-research",
+    "note": "Google Cloud and Microsoft are already listed for their AI motion. A broader cloud list has not been researched."
+  },
+  {
+    "id": "developer-platforms",
+    "name": "Developer platforms",
+    "status": "open-research",
+    "note": "No companies beyond the initial list."
+  },
+  {
+    "id": "enterprise-saas",
+    "name": "Enterprise SaaS",
+    "status": "open-research",
+    "note": "No companies beyond the initial list."
+  },
+  {
+    "id": "sales-tech",
+    "name": "Sales technology, CRM, and revenue intelligence",
+    "status": "open-research",
+    "note": "SkyDial is Alex's own product, not an employer target. No sales-tech employers have been added."
+  },
+  {
+    "id": "voice",
+    "name": "Voice and applied AI products",
+    "status": "seeded",
+    "note": "ElevenLabs is on the initial watchlist. Product claims are not recorded yet."
+  }
+]

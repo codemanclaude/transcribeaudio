@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+*.log
+.DS_Store
+data/runtime/**
+!data/runtime/.gitkeep
+data/private/**
+!data/private/.gitkeep
+tsconfig.tsbuildinfo
