@@ -9,6 +9,10 @@
 
 Times in the activity seed are 11:30 AM and 11:35 AM CT on December 6, 2026.
 
+## 0.1.2 — December 6, 2026, 1:05 PM CT
+
+- Added `docs/FOR_CLAUDE.md`: allow the read-only August audit, keep the résumé and the legal document out of git, and have Claude direct Antigravity at the existing CareerAgent branch.
+
 ## 0.1.1 — December 6, 2026, 12:56 PM CT
 
 - Confirmed Alex's MacBook Pro is connected and that `~/leadsync/CyberSecurityJobSearch` has a worker.

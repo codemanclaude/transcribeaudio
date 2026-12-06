@@ -28,7 +28,7 @@ Company briefs, decision-maker maps, LinkedIn edits, résumé tailoring, browser
 
 Alex's MacBook Pro is connected. Workers are registered for `~/leadsync/CyberSecurityJobSearch`, `~/leadsync/SkyDial`, and several Sellfire and HubSpot folders. This CareerAgent run is still the cloud VM for `codemanclaude/transcribeaudio`. A task started here cannot be moved onto those workers. The files were not opened, and the August repository was not modified.
 
-To audit it, start a run whose machine is `~/leadsync/CyberSecurityJobSearch` and follow `docs/MAC_AUDIT_CHECKLIST.md`.
+Claude is on the Mac in a local “CareerAgent project setup” session, paused on a read-only look at `DECISIONS.md` and the August codebase audit. Guidance for that session is in `docs/FOR_CLAUDE.md`. This cloud chat cannot type into Claude’s window. Claude should use computer use to have Google Antigravity build the next slice on the existing CareerAgent branch.
 
 ## Next session
 
